@@ -10,7 +10,8 @@ import org.springframework.context.annotation.Import;
         DatabaseConfig.class,
         VertexController.class,
         PathController.class,
-        GlobalExceptionHandler.class
+        GlobalExceptionHandler.class,
+        NetworkValidationController.class
 })
 public class Application {
 
