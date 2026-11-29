@@ -22,3 +22,5 @@ spatial-studio/Oracle_Spatial_Studio/
 libs/*.jar
 
 spatial_studio_config_backup.json
+
+.spatial-studio-data/
